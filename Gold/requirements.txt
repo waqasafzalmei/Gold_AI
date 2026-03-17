@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+yfinance
+scikit-learn
+plotly
+requests
+pytrends
+psycopg2-binary
+reportlab
+schedule
